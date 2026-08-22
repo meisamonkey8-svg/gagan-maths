@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gagan Maths — Class 10 Premium Learning</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css">
+<style id="formula-bank-style">
+#formulaBankOverlay{display:none;position:fixed;inset:0;z-index:99999;background:rgba(5,8,20,.94);overflow:auto;padding:24px}
+#formulaBank{max-width:1100px;margin:20px auto;background:#101827;border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px;color:#eef4ff}
+.fb-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:#101827;padding-bottom:16px;z-index:2}
+.fb-close,.fb-open{border:0;border-radius:12px;padding:11px 16px;cursor:pointer;font-weight:700}
+.fb-open{position:fixed;right:22px;bottom:22px;z-index:9998;background:#7c5cff;color:white;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.fb-close{background:#263247;color:#fff}
+.fb-search{width:100%;box-sizing:border-box;padding:13px 15px;border-radius:12px;border:1px solid #34415a;background:#0b1220;color:white;margin:8px 0 20px}
+.fb-chapter{margin:18px 0;border:1px solid #29354b;border-radius:18px;overflow:hidden;background:#0b1220}
+.fb-chapter h3{margin:0;padding:17px 20px;background:#151f31}
+.fb-row{display:grid;grid-template-columns:1fr 1.5fr;gap:18px;padding:15px 20px;border-top:1px solid #202b3e}
+.fb-name{font-weight:800;color:#aebfff}.fb-formula{font-family:Georgia,serif;font-size:1.08rem;color:#fff}
+@media(max-width:700px){#formulaBankOverlay{padding:10px}.fb-row{grid-template-columns:1fr}.fb-top{align-items:flex-start}.fb-open{right:12px;bottom:12px}}
+</style>
+<style id="textbook-theorem-style">
+.tb-open{position:fixed;right:22px;bottom:76px;z-index:9998;background:#14b8a6;color:#061713;border:0;border-radius:13px;padding:12px 17px;font-weight:800;cursor:pointer}
+#tb-overlay{display:none;position:fixed;inset:0;z-index:100000;background:#07101df5;overflow:auto;padding:18px}
+#tb-panel{max-width:1150px;margin:auto;background:#101a2a;color:#edf3ff;border:1px solid #2c3b53;border-radius:22px;padding:25px}
+.tb-head{display:flex;justify-content:space-between;gap:15px;position:sticky;top:0;background:#101a2a;padding-bottom:14px;z-index:2}.tb-close{background:#28364c;color:white;border:0;border-radius:10px;padding:10px 14px;cursor:pointer}
+.tb-search{width:100%;box-sizing:border-box;padding:13px;border-radius:11px;border:1px solid #35455f;background:#09111e;color:white;margin:8px 0 18px}
+.tb-ch{margin:20px 0;border:1px solid #2c3b53;border-radius:17px;overflow:hidden}.tb-ch>h2{margin:0;padding:17px 20px;background:#172438}
+.tb-card{padding:20px;border-top:1px solid #2c3b53}.tb-card h3{color:#9de7df}.tb-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tb-box{background:#0a1320;border:1px solid #2b3b52;border-radius:11px;padding:14px}
+.tb-label{text-transform:uppercase;font-size:.73rem;letter-spacing:.09em;opacity:.65;font-weight:800;margin-bottom:6px}.tb-proof{background:#0d1d2b;border-left:4px solid #14b8a6;padding:16px;line-height:1.7}.tb-exam{background:#171b2d;border-left:4px solid #8b7cff;padding:15px;line-height:1.6}
+@media(max-width:700px){#tb-overlay{padding:8px}.tb-two{grid-template-columns:1fr}.tb-open{right:12px;bottom:70px}}
+</style></head>
+<body><div class="progress"><div id="bar"></div></div>
+<header class="top"><div class="nav"><a class="brand" href="index.html"><img class="logo" src="logo.png">Gagan Maths</a><div class="spacer"></div>
+<input id="siteSearch" class="search" placeholder="Search this page…" aria-label="Search"></div></header>
+
+<main>
+<section class="hero">
+<div class="kicker">Class 10 • Board-ready learning</div>
+<h1>Maths, explained so you actually understand it.</h1>
+<p>A premium revision website rebuilt from the ZIP you uploaded — not just a formula dump. Each chapter is organised as <b>Concept → Reasoning → Proof → Example → Exam method → Practice → Revision</b>.</p>
+<p><span class="badge">12 chapters in your uploaded set</span><span class="badge">Original explanations</span><span class="badge">No copied textbook pages</span></p>
+</section>
+<section class="grid"><a class="card fade" data-search href="library/real-numbers/index.html">
+<div class="num">CHAPTER 01</div><h3>Real Numbers</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/polynomials/index.html">
+<div class="num">CHAPTER 02</div><h3>Polynomials</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/pair-of-linear-equations/index.html">
+<div class="num">CHAPTER 03</div><h3>Pair of Linear Equations</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/quadratic-equations/index.html">
+<div class="num">CHAPTER 04</div><h3>Quadratic Equations</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/arithmetic-progressions/index.html">
+<div class="num">CHAPTER 05</div><h3>Arithmetic Progressions</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/triangles/index.html">
+<div class="num">CHAPTER 06</div><h3>Triangles</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/coordinate-geometry/index.html">
+<div class="num">CHAPTER 07</div><h3>Coordinate Geometry</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/introduction-to-trigonometry/index.html">
+<div class="num">CHAPTER 08</div><h3>Introduction to Trigonometry</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/applications-of-trigonometry/index.html">
+<div class="num">CHAPTER 09</div><h3>Applications of Trigonometry</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/circles/index.html">
+<div class="num">CHAPTER 10</div><h3>Circles</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/areas-related-to-circles/index.html">
+<div class="num">CHAPTER 11</div><h3>Areas Related to Circles</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a><a class="card fade" data-search href="library/surface-areas-and-volumes/index.html">
+<div class="num">CHAPTER 12</div><h3>Surface Areas and Volumes</h3>
+<p>Learn the concept → worked examples → proofs/reasoning → board method → practice.</p>
+<span class="badge">Concepts</span><span class="badge">Proofs</span><span class="badge">Solutions</span>
+</a></section>
+<section class="chapter">
+<div class="section board"><h2>How to use this site</h2><p>Start with the simple concept section. Then open the worked example and proof. After that, attempt the practice questions without looking at the answer. Finish with the quick revision section before an exam.</p></div>
+<div class="section"><h2>Source & curriculum note</h2><p>This site uses original explanations aligned to the Class 10 mathematics topics in the current NCERT textbook structure and is designed to complement — not replace — your official textbook and school teaching.</p><p><a class="btn primary" href="https://www.ncert.nic.in/textbook.php?jemh1=0-12" target="_blank" rel="noopener">Open NCERT textbook</a> <a class="btn" href="https://cbseacademic.nic.in/" target="_blank" rel="noopener">CBSE Academic</a></p></div>
+</section></main>
+<footer>Gagan Maths • Class 10 learning companion • Built for understanding, practice and exam presentation.</footer>
+<script src="script.js"></script>
+<script id="formula-bank-script">
+function openFormulaBank(){document.getElementById('formulaBankOverlay').style.display='block';document.body.style.overflow='hidden'}
+function closeFormulaBank(){document.getElementById('formulaBankOverlay').style.display='none';document.body.style.overflow=''}
+function filterFormulaBank(){
+ const q=document.getElementById('fbSearch').value.toLowerCase();
+ document.querySelectorAll('.fb-chapter').forEach(c=>{
+   let hit=false;
+   c.querySelectorAll('.fb-row').forEach(r=>{let ok=r.innerText.toLowerCase().includes(q);r.style.display=ok?'grid':'none';if(ok)hit=true});
+   c.style.display=hit?'block':'none';
+ });
+}
+</script>
+
+<button class="fb-open" onclick="openFormulaBank()">📌 Formula Bank</button>
+<div id="formulaBankOverlay">
+ <div id="formulaBank">
+  <div class="fb-top"><div><h1 style="margin:0">📌 Formula Bank</h1><p style="margin:6px 0 0;opacity:.75">Chapter-by-chapter formula revision — separate from the learning content.</p></div><button class="fb-close" onclick="closeFormulaBank()">✕ Close</button></div>
+  <input id="fbSearch" class="fb-search" oninput="filterFormulaBank()" placeholder="Search a formula, chapter, theorem, or keyword…">
+  <section class="fb-chapter"><h3>📘 Real Numbers</h3><div class="fb-row"><div class="fb-name">Euclid's Division Lemma</div><div class="fb-formula">a = bq + r, where 0 ≤ r < b</div></div><div class="fb-row"><div class="fb-name">HCF–LCM relation</div><div class="fb-formula">For two positive integers a and b: HCF(a,b) × LCM(a,b) = a × b</div></div><div class="fb-row"><div class="fb-name">Prime factorisation</div><div class="fb-formula">Every composite number can be expressed as a product of primes, uniquely apart from order.</div></div></section><section class="fb-chapter"><h3>📘 Polynomials</h3><div class="fb-row"><div class="fb-name">Division algorithm</div><div class="fb-formula">p(x) = g(x)q(x) + r(x), where degree of r(x) < degree of g(x)</div></div><div class="fb-row"><div class="fb-name">Quadratic polynomial</div><div class="fb-formula">For ax² + bx + c, if zeroes are α and β: α + β = −b/a</div></div><div class="fb-row"><div class="fb-name">Product of zeroes</div><div class="fb-formula">αβ = c/a</div></div></section><section class="fb-chapter"><h3>📘 Pair of Linear Equations</h3><div class="fb-row"><div class="fb-name">General form</div><div class="fb-formula">a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0</div></div><div class="fb-row"><div class="fb-name">Unique solution</div><div class="fb-formula">a₁/a₂ ≠ b₁/b₂</div></div><div class="fb-row"><div class="fb-name">No solution</div><div class="fb-formula">a₁/a₂ = b₁/b₂ ≠ c₁/c₂</div></div><div class="fb-row"><div class="fb-name">Infinitely many solutions</div><div class="fb-formula">a₁/a₂ = b₁/b₂ = c₁/c₂</div></div></section><section class="fb-chapter"><h3>📘 Quadratic Equations</h3><div class="fb-row"><div class="fb-name">Standard form</div><div class="fb-formula">ax² + bx + c = 0, a ≠ 0</div></div><div class="fb-row"><div class="fb-name">Quadratic formula</div><div class="fb-formula">x = (−b ± √(b² − 4ac)) / 2a</div></div><div class="fb-row"><div class="fb-name">Discriminant</div><div class="fb-formula">D = b² − 4ac</div></div><div class="fb-row"><div class="fb-name">Nature of roots</div><div class="fb-formula">D > 0: two distinct real roots; D = 0: two equal real roots; D < 0: no real roots</div></div></section><section class="fb-chapter"><h3>📘 Arithmetic Progressions</h3><div class="fb-row"><div class="fb-name">nth term</div><div class="fb-formula">aₙ = a + (n − 1)d</div></div><div class="fb-row"><div class="fb-name">Sum of first n terms</div><div class="fb-formula">Sₙ = n/2 [2a + (n − 1)d]</div></div><div class="fb-row"><div class="fb-name">Alternative sum formula</div><div class="fb-formula">Sₙ = n/2 (a + l), where l is the last term</div></div></section><section class="fb-chapter"><h3>📘 Triangles</h3><div class="fb-row"><div class="fb-name">Basic Proportionality Theorem</div><div class="fb-formula">A line parallel to one side of a triangle divides the other two sides proportionally.</div></div><div class="fb-row"><div class="fb-name">Similarity criterion</div><div class="fb-formula">AA, SAS and SSS are standard criteria for similarity.</div></div><div class="fb-row"><div class="fb-name">Corresponding sides</div><div class="fb-formula">For similar triangles, corresponding sides are proportional.</div></div></section><section class="fb-chapter"><h3>📘 Coordinate Geometry</h3><div class="fb-row"><div class="fb-name">Distance formula</div><div class="fb-formula">√[(x₂ − x₁)² + (y₂ − y₁)²]</div></div><div class="fb-row"><div class="fb-name">Section formula</div><div class="fb-formula">((mx₂ + nx₁)/(m+n), (my₂ + ny₁)/(m+n)) for AP:PB = m:n</div></div><div class="fb-row"><div class="fb-name">Midpoint formula</div><div class="fb-formula">((x₁+x₂)/2, (y₁+y₂)/2)</div></div></section><section class="fb-chapter"><h3>📘 Introduction to Trigonometry</h3><div class="fb-row"><div class="fb-name">Sine</div><div class="fb-formula">sin θ = Perpendicular / Hypotenuse</div></div><div class="fb-row"><div class="fb-name">Cosine</div><div class="fb-formula">cos θ = Base / Hypotenuse</div></div><div class="fb-row"><div class="fb-name">Tangent</div><div class="fb-formula">tan θ = Perpendicular / Base</div></div><div class="fb-row"><div class="fb-name">Identity</div><div class="fb-formula">sin²θ + cos²θ = 1</div></div><div class="fb-row"><div class="fb-name">Identity</div><div class="fb-formula">1 + tan²θ = sec²θ</div></div><div class="fb-row"><div class="fb-name">Identity</div><div class="fb-formula">1 + cot²θ = cosec²θ</div></div></section><section class="fb-chapter"><h3>📘 Applications of Trigonometry</h3><div class="fb-row"><div class="fb-name">Height-distance idea</div><div class="fb-formula">Use a right triangle and select the trigonometric ratio matching the known and unknown sides.</div></div><div class="fb-row"><div class="fb-name">Angle of elevation</div><div class="fb-formula">The angle measured upward from the horizontal line of sight.</div></div><div class="fb-row"><div class="fb-name">Angle of depression</div><div class="fb-formula">The angle measured downward from the horizontal line of sight.</div></div></section><section class="fb-chapter"><h3>📘 Circles</h3><div class="fb-row"><div class="fb-name">Tangent-radius theorem</div><div class="fb-formula">The tangent at any point of a circle is perpendicular to the radius through the point of contact.</div></div><div class="fb-row"><div class="fb-name">Tangents from an external point</div><div class="fb-formula">The lengths of tangents drawn from an external point to a circle are equal.</div></div></section><section class="fb-chapter"><h3>📘 Areas Related to Circles</h3><div class="fb-row"><div class="fb-name">Circumference</div><div class="fb-formula">C = 2πr</div></div><div class="fb-row"><div class="fb-name">Area of circle</div><div class="fb-formula">A = πr²</div></div><div class="fb-row"><div class="fb-name">Arc length</div><div class="fb-formula">Arc length = (θ/360°) × 2πr</div></div><div class="fb-row"><div class="fb-name">Sector area</div><div class="fb-formula">Area of sector = (θ/360°) × πr²</div></div></section><section class="fb-chapter"><h3>📘 Surface Areas and Volumes</h3><div class="fb-row"><div class="fb-name">Cuboid volume</div><div class="fb-formula">V = lbh</div></div><div class="fb-row"><div class="fb-name">Cube volume</div><div class="fb-formula">V = a³</div></div><div class="fb-row"><div class="fb-name">Cylinder volume</div><div class="fb-formula">V = πr²h</div></div><div class="fb-row"><div class="fb-name">Cone volume</div><div class="fb-formula">V = ⅓πr²h</div></div><div class="fb-row"><div class="fb-name">Sphere volume</div><div class="fb-formula">V = ⁴⁄₃πr³</div></div><div class="fb-row"><div class="fb-name">Cylinder curved surface area</div><div class="fb-formula">CSA = 2πrh</div></div><div class="fb-row"><div class="fb-name">Cone curved surface area</div><div class="fb-formula">CSA = πrl</div></div><div class="fb-row"><div class="fb-name">Sphere surface area</div><div class="fb-formula">SA = 4πr²</div></div></section><section class="fb-chapter"><h3>📘 Statistics</h3><div class="fb-row"><div class="fb-name">Mean</div><div class="fb-formula">Mean = Σxᵢ / n for ungrouped data</div></div><div class="fb-row"><div class="fb-name">Grouped mean</div><div class="fb-formula">Mean = Σfᵢxᵢ / Σfᵢ</div></div><div class="fb-row"><div class="fb-name">Median</div><div class="fb-formula">Median = l + [(n/2 − cf)/f]h</div></div><div class="fb-row"><div class="fb-name">Mode</div><div class="fb-formula">Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)]h</div></div></section><section class="fb-chapter"><h3>📘 Probability</h3><div class="fb-row"><div class="fb-name">Classical probability</div><div class="fb-formula">P(E) = Number of favourable outcomes / Total number of equally likely outcomes</div></div><div class="fb-row"><div class="fb-name">Range</div><div class="fb-formula">0 ≤ P(E) ≤ 1</div></div><div class="fb-row"><div class="fb-name">Complement</div><div class="fb-formula">P(not E) = 1 − P(E)</div></div></section>
+ </div>
+</div>
+<script id="textbook-theorem-js">
+function openTB(){document.getElementById('tb-overlay').style.display='block';document.body.style.overflow='hidden'}
+function closeTB(){document.getElementById('tb-overlay').style.display='none';document.body.style.overflow=''}
+function searchTB(){const q=document.getElementById('tb-search').value.toLowerCase();document.querySelectorAll('.tb-ch').forEach(ch=>{let hit=false;ch.querySelectorAll('.tb-card').forEach(c=>{const ok=c.innerText.toLowerCase().includes(q);c.style.display=ok?'block':'none';if(ok)hit=true});ch.style.display=hit?'block':'none'})}
+</script><button class="tb-open" onclick="openTB()">📐 Textbook Theorems & Proofs</button>
+<div id="tb-overlay"><div id="tb-panel"><div class="tb-head"><div><h1 style="margin:0">📐 Theorems, Proofs & Solved Applications</h1><p style="opacity:.75">Statement → Given → To Prove → Proof → Simplified concept → Application</p></div><button class="tb-close" onclick="closeTB()">✕ Close</button></div>
+<input id="tb-search" class="tb-search" oninput="searchTB()" placeholder="Search theorem or proof…"><section class="tb-ch"><h2>📘 Real Numbers</h2><article class="tb-card"><h3>📐 Euclid&#x27;s Division Lemma</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>For positive integers a and b, there exist unique integers q and r such that a=bq+r, 0≤r&lt;b.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>a and b are positive integers.</div><div class="tb-box"><div class="tb-label">To Prove</div>a=bq+r, 0≤r&lt;b.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">This is the division algorithm. For fixed a and b, q and r are unique.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Always state 0≤r&lt;b.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">17=5×3+2.</div></div></article></section><section class="tb-ch"><h2>📘 Polynomials</h2><article class="tb-card"><h3>📐 Relationship between zeroes and coefficients</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>For ax²+bx+c, if α and β are zeroes, then α+β=−b/a and αβ=c/a.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>p(x)=ax²+bx+c, a≠0.</div><div class="tb-box"><div class="tb-label">To Prove</div>α+β=−b/a; αβ=c/a.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Write p(x)=a(x−α)(x−β)=a[x²−(α+β)x+αβ], then compare coefficients.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Factorise before comparing coefficients.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">For 2x²−5x+3, α+β=5/2 and αβ=3/2.</div></div></article></section><section class="tb-ch"><h2>📘 Pair of Linear Equations</h2><article class="tb-card"><h3>📐 Conditions for solutions</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>For two linear equations, ratios of coefficients determine whether the lines meet once, never, or coincide.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>a₁x+b₁y+c₁=0 and a₂x+b₂y+c₂=0.</div><div class="tb-box"><div class="tb-label">To Prove</div>Unique: a₁/a₂≠b₁/b₂; none: a₁/a₂=b₁/b₂≠c₁/c₂; infinite: all three equal.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">The ratios compare the slopes and relative positions of the two lines.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Write the three ratios in the same order.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">x+y=5 and 2x+2y=10 have infinitely many solutions.</div></div></article></section><section class="tb-ch"><h2>📘 Quadratic Equations</h2><article class="tb-card"><h3>📐 Quadratic Formula</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>For ax²+bx+c=0, the roots are x=(−b±√(b²−4ac))/(2a).</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>ax²+bx+c=0, a≠0.</div><div class="tb-box"><div class="tb-label">To Prove</div>Find x.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Divide by a, complete the square, take square roots and simplify to obtain the formula.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Use brackets around the entire numerator.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">x²−5x+6=0 gives x=3,2.</div></div></article></section><section class="tb-ch"><h2>📘 Arithmetic Progressions</h2><article class="tb-card"><h3>📐 nth Term</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>The nth term of an AP is aₙ=a+(n−1)d.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>First term a and common difference d.</div><div class="tb-box"><div class="tb-label">To Prove</div>aₙ=a+(n−1)d.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Starting at a, reaching the nth term requires n−1 additions of d.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Identify a,d,n first.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">3,7,11,... has a₁₀=39.</div></div></article></section><section class="tb-ch"><h2>📘 Triangles</h2><article class="tb-card"><h3>📐 Basic Proportionality Theorem</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>A line parallel to one side of a triangle divides the other two sides in the same ratio.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>In ΔABC, D on AB, E on AC and DE∥BC.</div><div class="tb-box"><div class="tb-label">To Prove</div>AD/DB=AE/EC.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Join BE and CD. Use equal-area triangles between the same parallels and equal-altitude area ratios to obtain AD/DB=AE/EC.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">A parallel line is the key clue.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">AD=3, DB=2, EC=4 gives AE=6.</div></div></article><article class="tb-card"><h3>📐 Converse of BPT</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>If a line divides two sides of a triangle in the same ratio, it is parallel to the third side.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>AD/DB=AE/EC.</div><div class="tb-box"><div class="tb-label">To Prove</div>DE∥BC.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Draw through D a line parallel to BC. BPT gives the same ratio on AC; uniqueness of the division point forces that line to be DE.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Equal division ratios signal the converse.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">2/3=2/3, so DE∥BC.</div></div></article><article class="tb-card"><h3>📐 Pythagoras Theorem</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>ΔABC is right-angled at B.</div><div class="tb-box"><div class="tb-label">To Prove</div>AC²=AB²+BC².</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Draw the altitude to the hypotenuse. Similarity of the smaller triangles with the original gives AB²=AC·AD and BC²=AC·DC. Add them and use AD+DC=AC.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Hypotenuse is opposite 90°.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">6²+8²=10².</div></div></article><article class="tb-card"><h3>📐 Converse of Pythagoras Theorem</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>If the square of one side equals the sum of the squares of the other two, the opposite angle is 90°.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>AC²=AB²+BC².</div><div class="tb-box"><div class="tb-label">To Prove</div>∠B=90°.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Construct a right triangle with legs AB and BC. Pythagoras gives its hypotenuse equal to AC. SSS congruence then gives the required right angle.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Use this to test side lengths.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">5²+12²=13², so it is right-angled.</div></div></article></section><section class="tb-ch"><h2>📘 Coordinate Geometry</h2><article class="tb-card"><h3>📐 Section Formula</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>The point dividing (x₁,y₁) and (x₂,y₂) internally in m:n is ((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n)).</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>P divides AB in m:n.</div><div class="tb-box"><div class="tb-label">To Prove</div>Coordinates of P.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Apply the same internal ratio to horizontal and vertical coordinates; this produces the weighted-average formula.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Keep the weights in the correct opposite-point order.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">A(2,3), B(8,9), 1:2 gives P(4,5).</div></div></article></section><section class="tb-ch"><h2>📘 Introduction to Trigonometry</h2><article class="tb-card"><h3>📐 sin²θ+cos²θ=1</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>For an acute angle θ in a right triangle, sin²θ+cos²θ=1.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>Perpendicular p, base b, hypotenuse h.</div><div class="tb-box"><div class="tb-label">To Prove</div>sin²θ+cos²θ=1.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Substitute p/h and b/h, then use p²+b²=h² from Pythagoras.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Convert ratios to sides first.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">sinθ=3/5 gives cosθ=4/5.</div></div></article></section><section class="tb-ch"><h2>📘 Applications of Trigonometry</h2><article class="tb-card"><h3>📐 Height-Distance Method</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>Heights and distances are solved by modelling the situation as a right triangle.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>A right triangle is formed by height, horizontal distance and line of sight.</div><div class="tb-box"><div class="tb-label">To Prove</div>Choose the correct trig ratio.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Draw and label the figure, identify opposite/adjacent/hypotenuse, choose sin/cos/tan, substitute and solve.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Draw the diagram before calculating.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">If opposite and adjacent are known, use tanθ=opposite/adjacent.</div></div></article></section><section class="tb-ch"><h2>📘 Circles</h2><article class="tb-card"><h3>📐 Tangent-Radius Theorem</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>The tangent at any point of a circle is perpendicular to the radius through the point of contact.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>A tangent touches at P; OP is radius.</div><div class="tb-box"><div class="tb-label">To Prove</div>OP ⟂ tangent.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">If it were not perpendicular, a point of the tangent would lie inside the circle, so the line would cut the circle twice and could not be a tangent. Hence OP is perpendicular.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Mark 90° at the contact point.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">If PT is tangent, ∠OPT=90°.</div></div></article><article class="tb-card"><h3>📐 Tangents from an External Point</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>Tangents from the same external point to a circle are equal.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>PA and PB are tangents from P; O is centre.</div><div class="tb-box"><div class="tb-label">To Prove</div>PA=PB.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Join OA, OB, OP. The two right triangles have equal radii and common hypotenuse OP, so they are congruent by RHS. Hence PA=PB.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Same external point + two tangents.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">PA=7 cm means PB=7 cm.</div></div></article></section><section class="tb-ch"><h2>📘 Areas Related to Circles</h2><article class="tb-card"><h3>📐 Area of a Sector</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>A sector is θ/360 of the whole circle, so its area is (θ/360)πr².</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>Radius r, central angle θ.</div><div class="tb-box"><div class="tb-label">To Prove</div>Area=(θ/360)πr².</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">A full circle is 360°. The sector occupies θ/360 of the circle, so multiply the circle&#x27;s area by that fraction.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Use degrees.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">For 90°, area is πr²/4.</div></div></article></section><section class="tb-ch"><h2>📘 Surface Areas and Volumes</h2><article class="tb-card"><h3>📐 Volume of a Cone</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>A cone has one-third the volume of a cylinder with the same radius and height.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>Same r and h.</div><div class="tb-box"><div class="tb-label">To Prove</div>V=1/3πr²h.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">The standard cone-volume result gives one-third of the corresponding cylinder volume πr²h.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Do not omit the 1/3.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">r=3,h=5 gives 15π cm³.</div></div></article></section><section class="tb-ch"><h2>📘 Statistics</h2><article class="tb-card"><h3>📐 Median of Grouped Data</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>Median=l+[(n/2−cf)/f]h.</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>l lower boundary, n total frequency, cf cumulative frequency before median class, f its frequency, h class size.</div><div class="tb-box"><div class="tb-label">To Prove</div>Median=l+[(n/2−cf)/f]h.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Find n/2, locate the median class in cumulative frequency, then substitute its values.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Find the median class before substituting.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">For n=40, locate cumulative frequency 20.</div></div></article></section><section class="tb-ch"><h2>📘 Probability</h2><article class="tb-card"><h3>📐 Classical Probability</h3>
+<div class="tb-box"><div class="tb-label">Statement</div>For equally likely outcomes, P(E)=n(E)/n(S).</div>
+<div class="tb-two" style="margin-top:12px"><div class="tb-box"><div class="tb-label">Given</div>S is sample space and E is event.</div><div class="tb-box"><div class="tb-label">To Prove</div>P(E)=favourable outcomes/total outcomes.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Proof — textbook style</div><div class="tb-proof">Probability is the fraction of all equally likely outcomes that favour the event.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Simplified concept</div><div class="tb-box">Denominator is total outcomes.</div></div>
+<div style="margin-top:12px"><div class="tb-label">Solved application</div><div class="tb-exam">A fair coin: P(H)=1/2.</div></div></article></section></div></div></body></html>
